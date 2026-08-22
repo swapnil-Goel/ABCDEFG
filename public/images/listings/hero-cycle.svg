@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Hero Sprint Cycle placeholder">
+  <rect width="400" height="320" fill="#FFF1F2"/>
+  <circle cx="200" cy="186" r="118" fill="#ffffff" opacity="0.55"/>
+  <circle cx="140" cy="228" r="46" fill="none" stroke="#111827" stroke-width="7"/><circle cx="264" cy="228" r="46" fill="none" stroke="#111827" stroke-width="7"/><path d="M140 228l50-74h48l26 74" fill="none" stroke="#5B21D6" stroke-width="7" stroke-linejoin="round"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#6B7280">Hero Sprint Cycle</text>
+</svg>

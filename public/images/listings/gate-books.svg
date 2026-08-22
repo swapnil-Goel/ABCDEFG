@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="GATE Book Set placeholder">
+  <rect width="400" height="320" fill="#FEF3C7"/>
+  <circle cx="200" cy="186" r="118" fill="#ffffff" opacity="0.55"/>
+  <rect x="120" y="200" width="164" height="26" rx="6" fill="#fff" stroke="#111827" stroke-width="6"/><rect x="128" y="168" width="148" height="26" rx="6" fill="#fff" stroke="#111827" stroke-width="6"/><rect x="136" y="136" width="132" height="26" rx="6" fill="#5B21D6"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#6B7280">GATE Book Set</text>
+</svg>

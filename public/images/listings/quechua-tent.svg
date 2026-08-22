@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Quechua Tent placeholder">
+  <rect width="400" height="320" fill="#F7FEE7"/>
+  <circle cx="200" cy="186" r="118" fill="#ffffff" opacity="0.55"/>
+  <path d="M200 110 300 262H100z" fill="#fff" stroke="#111827" stroke-width="6" stroke-linejoin="round"/><path d="M200 130v132M200 130l-40 132M200 130l40 132" stroke="#5B21D6" stroke-width="6"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#6B7280">Quechua Tent</text>
+</svg>

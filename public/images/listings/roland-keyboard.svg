@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Roland FP-30X placeholder">
+  <rect width="400" height="320" fill="#FDF2F8"/>
+  <circle cx="200" cy="186" r="118" fill="#ffffff" opacity="0.55"/>
+  <rect x="96" y="160" width="208" height="72" rx="10" fill="#fff" stroke="#111827" stroke-width="6"/><g fill="#111827"><rect x="120" y="160" width="10" height="42"/><rect x="152" y="160" width="10" height="42"/><rect x="200" y="160" width="10" height="42"/><rect x="232" y="160" width="10" height="42"/><rect x="264" y="160" width="10" height="42"/></g>
+  <text x="200" y="300" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#6B7280">Roland FP-30X</text>
+</svg>
