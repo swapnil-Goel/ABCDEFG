@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system,
+      "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+    /* Brand — royal purple */
+    --brand-50: 245 242 255;
+    --brand-100: 235 229 254;
+    --brand-200: 217 206 253;
+    --brand-300: 188 167 250;
+    --brand-400: 154 120 245;
+    --brand-500: 124 77 238;
+    --brand-600: 91 33 214;
+    --brand-700: 74 23 180;
+    --brand-800: 59 18 144;
+    --brand-900: 46 14 112;
+
+    /* Light theme surfaces */
+    --canvas: 255 255 255;
+    --surface: 250 250 252;
+    --elevated: 255 255 255;
+    --line: 232 232 240;
+
+    --ink: 17 24 39;
+    --ink-soft: 55 65 81;
+    --ink-muted: 107 114 128;
+    --ink-faint: 156 163 175;
+    --ink-inverse: 255 255 255;
+
+    --success: 22 163 74;
+    --warning: 217 119 6;
+    --danger: 220 38 38;
+    --star: 245 166 35;
+
+    --shadow: 17 24 39;
+
+    color-scheme: light;
+  }
+
+  .dark {
+    --canvas: 12 12 18;
+    --surface: 18 18 26;
+    --elevated: 25 25 35;
+    --line: 44 44 58;
+
+    --ink: 244 244 248;
+    --ink-soft: 209 209 220;
+    --ink-muted: 155 155 172;
+    --ink-faint: 118 118 136;
+    --ink-inverse: 17 24 39;
+
+    --brand-50: 33 24 60;
+    --brand-100: 45 32 82;
+    --brand-200: 63 44 118;
+    --brand-300: 108 78 190;
+    --brand-400: 141 108 235;
+    --brand-500: 158 128 245;
+    --brand-600: 139 104 248;
+    --brand-700: 168 142 250;
+    --brand-800: 199 183 252;
+    --brand-900: 228 220 254;
+
+    --success: 52 199 110;
+    --warning: 245 176 65;
+    --danger: 248 113 113;
+
+    --shadow: 0 0 0;
+
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2;
+    --tw-ring-offset-color: rgb(var(--canvas));
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(var(--cal-invert, 0));
+    cursor: pointer;
+  }
+
+  .dark input[type="date"] {
+    --cal-invert: 1;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-6 lg:px-10;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-elevated shadow-card;
+  }
+
+  .glass {
+    @apply border-b border-line bg-canvas/80 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-elevated px-4 py-3 text-[0.95rem] text-ink
+           placeholder:text-ink-faint focus:border-brand-500 focus:outline-none focus:ring-2
+           focus:ring-brand-500/25 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-ink-soft;
+  }
+
+  .hint {
+    @apply mt-1.5 text-xs text-ink-muted;
+  }
+
+  .prose-page {
+    @apply text-[0.98rem] leading-relaxed text-ink-soft;
+  }
+
+  .prose-page h2 {
+    @apply mb-3 mt-10 text-xl font-bold text-ink;
+  }
+
+  .prose-page p + p {
+    @apply mt-4;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden bg-line/60;
+  }
+
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full;
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgb(var(--canvas) / 0.45),
+      transparent
+    );
+    animation: shimmer 1.6s infinite;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
